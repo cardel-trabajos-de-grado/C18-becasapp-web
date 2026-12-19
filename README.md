@@ -33,7 +33,7 @@ El trabajo reporta una exactitud promedio de 85,8 % y una calificación de 8,45 
 ## Diferencias con la aplicación original
 
 - **Palabras parecidas.** El original usa Word2Vec y un mínimo de 80 %. Aquí se comparan las palabras que aparecen juntas en las becas, con un mínimo de 50 %.
-- **Idioma.** El original traduce los textos al inglés. Aquí todo se procesa en español.
+- **Idioma.** El original también traduce la búsqueda, del español al inglés o al revés. Aquí todo se procesa en español.
 - **Cuentas.** No hace falta registrarse y las calificaciones no cambian la recomendación.
 
 ## Cómo ejecutarla

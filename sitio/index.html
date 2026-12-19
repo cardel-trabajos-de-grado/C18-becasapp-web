@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BecasApp</title>
+<meta name="description" content="Recomendación de becas en computación según los intereses. Trabajo de grado de Daniel Vargas y Carlos Andrés Jiménez.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="ancho">
+  <h1>BecasApp</h1>
+  <p class="bajada">Encuentra becas de computación que se acercan a sus intereses.</p>
+  <p class="credito">Trabajo de grado de <strong>Daniel Vargas Cano</strong> y <strong>Carlos Andrés Jiménez Castrillón</strong>, Universidad del Valle, sede Tuluá, 2022. Dirigido por Carlos Andrés Delgado Saavedra.</p>
+</div></header>
+<main class="ancho">
+<p class="caja"><strong>Convocatorias de ejemplo.</strong> Las becas y las entidades son inventadas. No hay ninguna convocatoria abierta en esta página.</p>
+  <fieldset><legend>Sus intereses, entre tres y cinco</legend><div id="intereses" class="fila"></div></fieldset><p id="aviso" role="status"></p>
+  <form id="formulario" class="fila"><label for="consulta">Buscar otra cosa</label><input id="consulta" type="search" autocomplete="off"><button class="principal">Buscar</button></form>
+  <div id="listas"><section aria-labelledby="t-rec"><h2 id="t-rec" role="status">Según sus intereses</h2><div id="recomendadas" class="becas"></div></section>
+    <section aria-labelledby="t-rel"><h2 id="t-rel">También le pueden interesar</h2><p id="parecidas" class="suave"></p><div id="relacionadas" class="becas"></div></section></div>
+  <section id="detalle" aria-label="Detalle de la beca" hidden><p><button type="button" id="volver">Volver a las becas</button></p><div id="ficha" class="caja"></div></section>
+</main>
+<footer><div class="ancho">
+  <p>Los intereses y las calificaciones quedan en este navegador.</p>
+  <p><a href="https://github.com/cardel-trabajos-de-grado/C18-Aplicacion-de-becas">Aplicación original</a> · <a href="https://github.com/cardel-trabajos-de-grado/C18-becasapp-web">Código de esta página</a> · <a href="https://cardel.github.io/proyectos.html">Otros trabajos dirigidos</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
